@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="conteudo das aulas de JAVASCRIPT  ">
+    <meta name="keywords" content="sites, web, frontend">
+    <meta name="author" content="Carlos Eduardo">
+    <title>DESAFIO 01 - JAVASCRIPT</title>
+</head>
+<body>
+    <h1>DESAFIO 01</h1>
+    <hr>
+
+    <p id="n1">Numero 1</p>
+    <p id="sinal">Operação</p>
+    <p id="n2">Numero 2</p>
+    <p id="resposta">Resultado</p>
+    <script>
+ 
+        window.alert("DESAFIO 01");
+        let num1 = window.prompt("Qual é o seu 1º número? ");
+        let num2 = window.prompt("Qual é o seu 2º número? ");
+        num1 = parseFloat(num1)
+        num2 = parseFloat(num2)
+        let resultado = 0
+        let operacao = window.prompt("Qual é a operação que deseja efetuar? + para SOMA ou - para SUBTRAÇÃO ");
+      
+        if (operacao == "+"){
+            resultado = num1 + num2
+        }
+
+        else{
+            resultado = num1 - num2
+        }
+
+        document.getElementById("n1").innerText = num1
+        document.getElementById("sinal").innerText = operacao
+        document.getElementById("n2").innerText = num2
+        document.getElementById("resposta").innerText = resultado
+        
+        //alert(resultado)
+
+        
+   
+
+    </script>
+</body>
+</html>
